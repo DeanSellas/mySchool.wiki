@@ -1,7 +1,7 @@
-# What is the Development Build?
+# What is the Development Branch?
 The Development Branch is the most current build of mySchool. This build is meant for public testing of new features and will allow me to see how the app reacts in a real world environment without having to worry about breaking the official build. I created the Development Branch site in order to avoid breaking future versions of the app, in the past every change I made would be pushed directly to the main site this caused many bugs to slip through the cracks and ruin user experience. 
 
-## How can I access the Development Build?
+## How can I access the Development Branch?
 
 Simple, go [here](http://thespacecoder.com/myschool/#/) and you will be using the test build. Please read the Disclaimer before using the Development Build just so you understand the risks of using it.
 
